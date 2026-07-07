@@ -1,0 +1,501 @@
+PatientID,Age,Gender,Disease,BMI,Systolic_BP,Diastolic_BP,Cholesterol,Heart_Rate,Glucose,Smoker
+P0001,51,Male,Diabetes,27.0,114,73,188,76,60,No
+P0002,78,Female,None,24.5,120,75,207,82,98,No
+P0003,62,Female,None,26.7,108,55,221,65,96,No
+P0004,34,Female,Arthritis,25.2,111,60,167,75,92,No
+P0005,28,Male,None,29.5,95,74,148,49,74,No
+P0006,53,Male,None,30.8,126,60,154,86,71,No
+P0007,21,Male,Arthritis,22.1,108,59,173,56,112,No
+P0008,77,Female,None,19.3,112,75,178,93,86,No
+P0009,66,Female,Arthritis,16.8,120,76,163,71,108,No
+P0010,36,Female,Arthritis,28.5,105,63,145,72,78,Yes
+P0011,14,Male,Obesity,20.5,108,57,174,67,105,No
+P0012,69,Female,None,15.2,138,82,196,72,133,Yes
+P0013,42,Female,Hypertension,27.9,96,80,211,92,115,No
+P0014,67,Male,None,38.5,125,78,170,45,90,No
+P0015,16,Male,None,26.0,104,63,176,90,106,Yes
+P0016,34,Male,Hypertension,30.2,119,59,158,79,94,No
+P0017,45,Male,None,26.4,118,60,189,61,100,Yes
+P0018,45,Female,Hypertension,25.5,108,71,160,62,92,No
+P0019,36,Male,Heart Disease,30.6,109,69,210,95,96,No
+P0020,56,Male,None,24.5,112,80,127,64,105,Yes
+P0021,25,Female,Hypertension,27.3,120,69,177,61,75,Yes
+P0022,42,Male,None,27.6,115,54,201,89,75,No
+P0023,47,Male,None,22.7,135,75,196,79,65,Yes
+P0024,54,Male,Asthma,31.0,118,60,284,64,60,Yes
+P0025,57,Male,Hypertension,25.1,113,65,202,78,70,No
+P0026,24,Female,Diabetes,22.2,93,66,155,63,104,No
+P0027,17,Male,Obesity,28.7,88,79,187,88,78,No
+P0028,67,Female,Thyroid Disorder,21.5,108,95,128,88,113,Yes
+P0029,50,Female,Arthritis,26.1,120,72,187,81,101,No
+P0030,31,Male,Diabetes,26.0,116,63,161,79,60,No
+P0031,72,Female,Arthritis,31.4,109,75,222,96,116,Yes
+P0032,47,Male,Obesity,28.4,125,74,171,75,120,No
+P0033,66,Male,None,25.9,118,67,186,61,75,No
+P0034,46,Female,Hypertension,30.1,118,81,168,80,111,Yes
+P0035,82,Female,None,33.0,145,74,251,100,79,No
+P0036,76,Female,Obesity,28.8,136,75,179,63,102,No
+P0037,40,Male,Thyroid Disorder,26.1,111,71,254,71,68,No
+P0038,62,Male,Heart Disease,19.4,113,73,218,80,60,No
+P0039,56,Female,Arthritis,20.7,98,75,207,74,90,No
+P0040,69,Male,Thyroid Disorder,24.5,117,65,203,63,97,No
+P0041,27,Male,Hypertension,23.0,107,60,204,88,90,Yes
+P0042,57,Female,Thyroid Disorder,25.1,110,60,123,103,70,No
+P0043,64,Male,Arthritis,26.3,121,73,180,77,90,No
+P0044,13,Female,Hypertension,28.6,105,68,220,64,107,No
+P0045,23,Male,Diabetes,25.6,106,67,188,56,99,No
+P0046,8,Female,Arthritis,28.4,96,75,141,78,105,No
+P0047,40,Male,Hypertension,26.3,116,66,188,88,83,No
+P0048,57,Female,Obesity,16.1,124,74,250,81,129,No
+P0049,72,Female,Heart Disease,21.3,114,62,234,75,71,No
+P0050,46,Male,Obesity,25.3,130,64,188,68,112,No
+P0051,74,Female,Hypertension,20.0,125,77,223,62,130,Yes
+P0052,20,Female,None,29.0,107,70,177,85,112,No
+P0053,14,Female,Thyroid Disorder,33.7,112,60,130,86,95,Yes
+P0054,44,Female,Thyroid Disorder,32.1,118,66,158,56,87,No
+P0055,51,Female,None,24.9,127,56,245,94,126,No
+P0056,44,Female,Hypertension,33.5,118,64,180,82,64,No
+P0057,7,Male,None,26.7,96,68,181,92,76,No
+P0058,43,Male,Hypertension,24.3,119,71,180,59,90,No
+P0059,21,Male,Hypertension,22.9,96,67,257,59,131,No
+P0060,57,Male,Diabetes,24.5,121,69,247,73,109,No
+P0061,51,Male,Asthma,24.1,118,68,268,81,76,No
+P0062,28,Male,None,26.9,108,59,184,97,92,No
+P0063,35,Female,Arthritis,26.8,111,71,200,83,85,No
+P0064,25,Male,Asthma,26.0,90,67,137,72,82,No
+P0065,43,Male,Diabetes,28.2,110,70,242,63,124,No
+P0066,62,Female,Thyroid Disorder,32.0,123,65,149,90,66,No
+P0067,27,Male,Heart Disease,30.7,111,50,198,63,140,No
+P0068,54,Female,Asthma,18.6,109,77,152,95,121,No
+P0069,35,Male,Hypertension,14.0,125,61,169,72,127,Yes
+P0070,30,Female,None,30.7,102,58,161,94,88,No
+P0071,43,Female,Arthritis,19.2,125,72,169,83,96,No
+P0072,26,Male,Diabetes,24.9,113,61,171,73,64,No
+P0073,35,Male,Hypertension,20.1,106,74,171,69,87,No
+P0074,23,Female,Arthritis,17.0,126,68,219,71,112,No
+P0075,80,Female,Arthritis,28.7,116,77,151,80,132,No
+P0076,45,Female,Diabetes,29.8,125,56,198,76,72,No
+P0077,32,Female,Thyroid Disorder,23.1,121,74,233,68,91,No
+P0078,48,Male,Hypertension,14.0,110,69,172,73,96,No
+P0079,42,Male,Asthma,23.3,129,63,165,76,65,No
+P0080,41,Male,Thyroid Disorder,28.0,112,67,182,49,115,Yes
+P0081,56,Female,Heart Disease,18.6,122,54,231,80,82,No
+P0082,58,Female,Arthritis,26.9,123,72,197,63,95,No
+P0083,35,Male,Heart Disease,25.9,111,57,171,61,89,No
+P0084,34,Male,Diabetes,28.9,120,54,207,55,80,Yes
+P0085,40,Male,Thyroid Disorder,26.6,122,54,151,53,100,No
+P0086,3,Male,Heart Disease,21.1,85,69,214,59,95,No
+P0087,17,Female,None,32.0,119,58,204,66,91,No
+P0088,69,Female,Diabetes,25.2,108,83,179,98,82,No
+P0089,74,Female,Diabetes,25.9,136,67,161,69,108,Yes
+P0090,40,Male,Hypertension,21.3,125,52,159,77,141,No
+P0091,55,Male,Arthritis,23.8,108,59,209,80,103,No
+P0092,50,Female,Heart Disease,21.6,113,77,233,77,125,No
+P0093,95,Female,None,25.1,122,73,168,74,65,Yes
+P0094,65,Female,Asthma,34.6,121,65,206,61,104,No
+P0095,42,Female,Thyroid Disorder,19.1,112,68,120,92,73,No
+P0096,27,Female,Diabetes,17.9,117,68,170,97,63,No
+P0097,16,Female,None,33.4,119,71,189,55,82,Yes
+P0098,48,Male,None,25.0,131,79,158,63,130,No
+P0099,31,Male,None,22.7,105,62,157,72,124,No
+P0100,19,Male,None,31.2,105,52,167,63,106,No
+P0101,33,Male,None,23.0,95,62,200,81,62,No
+P0102,25,Female,Obesity,35.1,101,66,183,66,95,No
+P0103,75,Male,Hypertension,29.4,136,64,120,101,108,No
+P0104,60,Female,Hypertension,23.6,137,61,120,89,104,Yes
+P0105,44,Female,Thyroid Disorder,36.8,103,69,169,78,60,No
+P0106,71,Male,Obesity,23.0,119,70,206,87,78,Yes
+P0107,46,Male,None,29.7,116,67,120,88,98,No
+P0108,29,Female,Asthma,27.5,113,58,173,68,113,No
+P0109,72,Male,Hypertension,32.5,117,69,172,65,60,No
+P0110,54,Male,Hypertension,33.8,123,61,239,76,96,Yes
+P0111,26,Male,Arthritis,26.2,104,71,177,85,104,No
+P0112,41,Male,Asthma,22.2,114,74,203,77,121,No
+P0113,29,Female,Diabetes,28.3,116,50,195,56,117,Yes
+P0114,20,Female,Asthma,22.6,107,56,120,65,115,Yes
+P0115,61,Female,Hypertension,36.1,117,57,217,74,80,Yes
+P0116,79,Female,Obesity,26.7,127,67,198,74,60,No
+P0117,19,Female,Diabetes,24.2,106,62,208,99,90,No
+P0118,55,Male,None,26.9,116,57,320,58,125,No
+P0119,33,Female,Diabetes,19.3,109,58,120,81,135,Yes
+P0120,36,Female,Asthma,21.1,129,57,250,93,118,No
+P0121,34,Female,Hypertension,32.0,118,67,180,102,111,No
+P0122,29,Female,Hypertension,22.7,107,65,200,70,109,No
+P0123,45,Male,Heart Disease,20.8,123,61,188,81,86,No
+P0124,30,Male,Asthma,28.7,107,66,175,82,97,Yes
+P0125,49,Male,Obesity,31.9,129,63,170,77,142,Yes
+P0126,44,Male,Diabetes,29.6,119,64,202,74,76,Yes
+P0127,40,Female,Arthritis,31.0,113,79,137,80,140,No
+P0128,28,Female,None,22.2,114,75,216,45,92,Yes
+P0129,34,Male,None,18.9,96,55,175,83,133,No
+P0130,58,Female,Hypertension,33.5,109,75,150,77,65,No
+P0131,54,Male,Asthma,24.4,107,75,174,72,115,No
+P0132,27,Male,Hypertension,24.7,111,55,234,100,82,No
+P0133,46,Male,Diabetes,32.6,133,73,171,67,65,No
+P0134,58,Male,Thyroid Disorder,28.8,143,81,203,70,105,No
+P0135,14,Female,Hypertension,28.3,111,53,164,99,125,Yes
+P0136,54,Male,Asthma,36.8,124,61,217,65,79,No
+P0137,33,Female,Obesity,22.8,94,73,214,68,63,No
+P0138,55,Female,Arthritis,30.6,114,70,255,73,98,No
+P0139,31,Male,Obesity,26.3,103,69,184,85,98,No
+P0140,12,Female,Hypertension,27.3,98,65,213,77,114,No
+P0141,15,Female,Diabetes,33.6,104,65,193,59,124,No
+P0142,45,Male,Obesity,28.5,111,56,235,69,99,No
+P0143,49,Female,Hypertension,28.7,97,76,165,68,146,No
+P0144,28,Male,Heart Disease,31.4,117,74,216,74,106,Yes
+P0145,56,Male,Hypertension,24.2,109,67,183,80,91,No
+P0146,15,Male,Hypertension,21.8,108,62,188,80,60,No
+P0147,43,Female,Heart Disease,20.8,136,54,193,54,93,No
+P0148,23,Female,Hypertension,16.2,99,68,199,88,92,No
+P0149,33,Male,Obesity,36.3,86,70,186,78,124,No
+P0150,45,Male,Arthritis,20.5,113,66,198,92,112,Yes
+P0151,29,Female,None,24.9,121,73,245,80,71,No
+P0152,38,Male,Diabetes,24.6,133,63,224,88,104,No
+P0153,63,Male,Hypertension,27.5,110,74,220,81,117,No
+P0154,34,Male,Hypertension,30.1,117,57,174,91,138,Yes
+P0155,60,Female,Arthritis,30.3,116,69,159,81,122,No
+P0156,24,Male,Arthritis,23.1,107,62,223,74,119,No
+P0157,54,Female,Hypertension,25.2,145,70,221,102,102,No
+P0158,70,Female,Thyroid Disorder,27.4,109,68,242,86,110,No
+P0159,1,Male,Hypertension,24.8,103,59,169,82,131,Yes
+P0160,30,Female,Obesity,34.0,115,71,182,60,67,No
+P0161,55,Male,Arthritis,28.5,130,65,133,60,91,No
+P0162,41,Female,None,29.7,115,53,176,79,81,No
+P0163,51,Female,Arthritis,29.3,121,82,225,77,109,No
+P0164,34,Female,None,31.9,108,76,174,68,131,Yes
+P0165,46,Male,Heart Disease,26.9,119,57,212,77,85,No
+P0166,42,Female,None,19.5,111,72,183,94,60,No
+P0167,66,Male,Hypertension,28.0,129,66,201,83,90,No
+P0168,49,Male,None,22.7,113,69,150,61,123,No
+P0169,51,Male,Obesity,23.4,122,70,193,74,113,No
+P0170,37,Female,None,28.9,113,64,120,65,111,No
+P0171,36,Female,Asthma,32.2,124,59,183,70,93,Yes
+P0172,37,Male,Arthritis,26.1,112,60,133,70,68,No
+P0173,52,Female,Obesity,27.5,100,60,232,69,113,No
+P0174,37,Male,None,34.5,126,59,217,60,79,No
+P0175,50,Female,Hypertension,27.2,108,67,206,73,155,No
+P0176,82,Male,Hypertension,39.0,122,67,243,68,114,No
+P0177,60,Female,Diabetes,28.8,115,74,157,45,85,No
+P0178,39,Male,Hypertension,17.2,127,78,251,100,85,No
+P0179,66,Female,None,29.8,102,65,223,88,98,No
+P0180,37,Male,Diabetes,27.9,144,67,182,70,94,No
+P0181,8,Male,Thyroid Disorder,32.4,113,65,230,75,128,Yes
+P0182,26,Male,Heart Disease,29.4,111,68,151,61,105,No
+P0183,11,Female,Diabetes,25.3,103,62,161,95,82,Yes
+P0184,38,Female,None,19.9,116,72,169,98,147,No
+P0185,45,Male,Arthritis,25.0,121,71,171,77,101,No
+P0186,75,Female,Asthma,21.7,133,61,153,87,119,No
+P0187,50,Female,Obesity,23.1,123,74,233,77,85,No
+P0188,41,Female,Arthritis,28.9,115,73,181,59,109,No
+P0189,59,Female,Diabetes,34.3,119,63,202,70,108,Yes
+P0190,5,Male,Thyroid Disorder,28.0,100,61,170,77,60,No
+P0191,49,Male,Thyroid Disorder,20.0,115,73,126,70,150,No
+P0192,58,Female,Arthritis,28.2,132,67,199,72,132,No
+P0193,18,Female,Diabetes,32.0,112,71,123,74,90,No
+P0194,65,Female,Arthritis,23.0,93,89,188,74,72,No
+P0195,51,Male,Hypertension,25.3,124,61,142,76,109,No
+P0196,37,Male,Hypertension,26.1,115,55,260,62,102,No
+P0197,56,Female,Diabetes,22.1,119,71,222,66,109,No
+P0198,85,Female,Asthma,29.2,126,79,194,60,105,Yes
+P0199,48,Female,None,25.4,128,65,234,87,113,Yes
+P0200,49,Female,None,28.1,127,79,160,50,136,No
+P0201,36,Female,None,21.6,105,55,209,89,114,No
+P0202,29,Male,Heart Disease,23.8,114,70,197,92,74,No
+P0203,59,Male,Heart Disease,29.6,111,64,199,71,134,Yes
+P0204,29,Female,Heart Disease,24.1,96,78,235,45,141,No
+P0205,46,Female,Thyroid Disorder,34.6,110,83,216,71,179,No
+P0206,36,Male,Hypertension,24.0,121,59,200,74,72,No
+P0207,53,Male,None,27.1,128,64,132,63,106,No
+P0208,51,Female,Obesity,30.7,123,75,156,69,60,Yes
+P0209,63,Male,Asthma,18.9,129,66,186,93,114,No
+P0210,35,Male,None,17.2,117,65,193,83,86,No
+P0211,40,Female,Asthma,18.4,108,66,150,64,148,Yes
+P0212,27,Female,None,32.3,114,50,274,56,81,Yes
+P0213,37,Female,None,23.2,121,65,243,71,60,Yes
+P0214,51,Male,Heart Disease,38.8,125,62,211,72,88,Yes
+P0215,58,Female,Diabetes,23.2,132,65,193,81,60,No
+P0216,28,Male,Obesity,26.9,117,76,183,69,119,No
+P0217,60,Male,None,33.7,125,59,157,81,60,Yes
+P0218,69,Female,Diabetes,36.0,135,77,193,98,101,Yes
+P0219,52,Female,Obesity,36.3,118,66,199,85,60,No
+P0220,78,Female,Arthritis,32.0,118,69,147,74,92,No
+P0221,31,Female,None,31.1,109,71,202,73,141,No
+P0222,22,Female,Hypertension,29.0,100,66,185,71,109,No
+P0223,12,Male,Arthritis,29.9,97,66,123,89,78,No
+P0224,71,Male,None,23.2,123,78,160,67,99,No
+P0225,56,Male,Hypertension,21.9,112,66,176,76,100,Yes
+P0226,43,Male,Diabetes,26.0,112,62,256,76,112,No
+P0227,50,Female,Thyroid Disorder,25.1,99,59,209,69,66,No
+P0228,24,Male,Diabetes,23.7,111,57,143,59,115,No
+P0229,89,Female,None,29.5,131,97,207,79,60,No
+P0230,47,Female,Asthma,30.8,108,77,136,74,84,No
+P0231,46,Female,Diabetes,26.4,123,56,228,81,88,Yes
+P0232,58,Female,None,33.4,130,58,174,69,116,No
+P0233,53,Female,Asthma,20.3,102,72,187,90,101,Yes
+P0234,49,Female,Obesity,25.0,110,72,236,64,65,Yes
+P0235,30,Male,Heart Disease,22.4,103,69,145,96,75,No
+P0236,53,Female,Obesity,16.7,109,66,141,54,105,No
+P0237,78,Male,Hypertension,25.6,136,71,170,80,98,No
+P0238,69,Male,Heart Disease,25.4,122,73,226,81,86,No
+P0239,73,Female,Thyroid Disorder,33.6,123,72,137,65,88,Yes
+P0240,35,Male,Diabetes,29.2,92,50,120,80,117,Yes
+P0241,27,Female,Arthritis,20.9,116,62,174,90,87,No
+P0242,42,Female,Diabetes,35.3,102,59,209,48,98,No
+P0243,46,Female,None,32.1,117,68,232,81,154,No
+P0244,64,Male,Hypertension,28.9,125,93,174,45,64,No
+P0245,14,Male,Thyroid Disorder,24.9,119,65,176,63,60,No
+P0246,72,Female,Asthma,21.2,112,68,230,95,120,No
+P0247,42,Male,Diabetes,24.1,85,74,125,68,83,Yes
+P0248,37,Female,Hypertension,31.4,115,69,176,61,92,No
+P0249,26,Female,Hypertension,35.4,127,67,197,73,80,No
+P0250,15,Female,Obesity,33.7,118,67,206,100,94,No
+P0251,59,Male,Heart Disease,23.6,123,85,172,53,140,No
+P0252,46,Male,None,20.4,111,58,191,62,120,No
+P0253,21,Female,Asthma,26.7,115,67,120,93,122,No
+P0254,21,Male,Diabetes,17.2,98,56,167,97,65,Yes
+P0255,38,Male,Obesity,27.6,118,70,206,74,71,No
+P0256,75,Female,Arthritis,25.3,131,64,156,60,60,Yes
+P0257,40,Female,Hypertension,23.7,125,63,192,100,80,No
+P0258,17,Female,Hypertension,18.0,134,60,206,94,124,Yes
+P0259,40,Female,Hypertension,28.6,118,74,178,83,113,No
+P0260,40,Male,None,23.3,109,73,196,65,94,No
+P0261,1,Female,Arthritis,20.2,100,50,156,74,99,No
+P0262,44,Female,Asthma,14.0,98,67,183,73,83,Yes
+P0263,40,Male,None,25.9,107,60,211,79,105,Yes
+P0264,57,Female,None,34.9,116,58,195,92,119,No
+P0265,78,Female,Obesity,34.3,122,70,169,86,60,No
+P0266,65,Female,None,23.7,124,67,198,62,107,No
+P0267,40,Female,Diabetes,23.0,106,85,215,92,123,Yes
+P0268,25,Female,Hypertension,28.3,120,67,120,79,90,No
+P0269,91,Male,Diabetes,21.0,132,63,231,83,118,No
+P0270,46,Male,Hypertension,27.5,116,62,178,93,170,Yes
+P0271,45,Female,Obesity,29.8,112,75,205,62,97,No
+P0272,44,Female,Thyroid Disorder,32.1,117,83,232,75,110,No
+P0273,48,Female,Hypertension,25.5,125,55,142,69,82,No
+P0274,42,Female,Hypertension,25.0,106,51,165,56,105,No
+P0275,34,Female,Asthma,21.6,105,80,180,79,112,No
+P0276,35,Female,Thyroid Disorder,21.9,109,68,163,105,105,No
+P0277,44,Female,Diabetes,24.9,102,60,251,53,75,No
+P0278,35,Female,Asthma,27.8,104,70,160,75,105,No
+P0279,32,Female,Hypertension,30.6,106,50,171,83,137,No
+P0280,46,Female,Hypertension,22.0,125,67,197,76,111,No
+P0281,40,Female,Thyroid Disorder,33.5,117,69,148,74,124,No
+P0282,72,Male,Thyroid Disorder,24.6,127,78,176,59,94,No
+P0283,1,Male,Hypertension,25.9,109,52,201,78,119,No
+P0284,64,Male,Thyroid Disorder,22.3,121,70,178,66,107,No
+P0285,67,Female,Arthritis,14.0,127,63,187,49,76,No
+P0286,7,Male,None,30.4,101,63,171,89,108,Yes
+P0287,38,Male,Asthma,29.7,116,59,137,87,75,No
+P0288,38,Female,Obesity,24.6,107,62,201,76,84,No
+P0289,19,Male,Asthma,26.3,85,55,251,78,105,Yes
+P0290,30,Female,Arthritis,28.6,109,70,191,88,107,No
+P0291,25,Male,Hypertension,18.2,123,71,198,78,70,No
+P0292,76,Male,Hypertension,23.4,136,70,214,86,126,No
+P0293,61,Female,Diabetes,30.0,131,69,146,71,114,No
+P0294,67,Male,Arthritis,19.7,136,58,250,91,82,No
+P0295,57,Male,Diabetes,27.5,121,66,197,79,62,Yes
+P0296,24,Female,Arthritis,19.2,110,63,247,77,96,No
+P0297,35,Female,Thyroid Disorder,28.3,106,86,164,60,89,Yes
+P0298,53,Male,Hypertension,25.8,115,59,254,78,103,Yes
+P0299,23,Female,Arthritis,17.9,114,75,217,65,91,Yes
+P0300,57,Male,Asthma,31.8,132,77,209,67,60,No
+P0301,40,Male,None,22.3,113,68,198,65,90,No
+P0302,38,Female,Hypertension,21.9,109,80,181,62,92,Yes
+P0303,57,Female,Arthritis,27.0,120,72,232,100,116,Yes
+P0304,52,Female,None,31.7,124,71,195,91,83,No
+P0305,38,Female,Thyroid Disorder,20.9,99,65,121,98,142,Yes
+P0306,65,Female,Arthritis,26.3,100,80,151,60,60,Yes
+P0307,25,Female,Asthma,28.1,103,73,183,76,133,Yes
+P0308,56,Male,Obesity,29.5,107,63,201,59,94,No
+P0309,55,Female,None,26.9,114,58,188,67,121,No
+P0310,39,Male,Obesity,24.2,112,64,233,64,102,No
+P0311,50,Male,Hypertension,21.9,113,61,122,90,128,No
+P0312,22,Male,Thyroid Disorder,26.4,122,63,195,70,90,No
+P0313,61,Male,Arthritis,20.6,125,79,126,88,73,No
+P0314,41,Female,Arthritis,14.0,117,62,217,82,136,No
+P0315,35,Female,Diabetes,28.2,118,65,187,103,97,No
+P0316,63,Female,Arthritis,30.5,111,70,205,57,106,No
+P0317,32,Male,Heart Disease,14.2,122,72,160,90,131,Yes
+P0318,19,Male,Arthritis,21.0,106,50,235,89,74,No
+P0319,16,Male,Hypertension,29.1,112,58,226,63,115,No
+P0320,55,Male,Arthritis,36.3,109,70,210,87,85,No
+P0321,21,Female,Thyroid Disorder,26.1,92,73,185,79,97,No
+P0322,76,Female,Hypertension,22.4,135,67,210,72,102,No
+P0323,7,Female,Thyroid Disorder,25.1,106,50,165,65,62,Yes
+P0324,75,Male,Heart Disease,32.9,117,76,220,66,81,No
+P0325,48,Female,None,22.8,108,62,248,100,134,No
+P0326,43,Female,None,22.0,126,57,227,75,122,No
+P0327,35,Female,Obesity,23.6,100,60,164,84,98,No
+P0328,52,Female,None,21.2,135,66,203,66,106,No
+P0329,44,Male,None,26.6,106,62,145,66,93,No
+P0330,64,Male,Heart Disease,34.1,129,52,210,88,134,No
+P0331,47,Male,Diabetes,27.6,113,74,206,59,95,Yes
+P0332,47,Female,Arthritis,24.7,122,77,125,70,106,No
+P0333,38,Male,None,24.5,108,71,149,75,129,No
+P0334,43,Male,None,18.2,113,57,180,76,81,No
+P0335,50,Male,None,30.4,118,66,179,73,139,No
+P0336,14,Male,Asthma,25.6,95,62,148,80,62,No
+P0337,20,Female,None,25.1,114,68,204,83,141,No
+P0338,58,Female,Hypertension,42.0,115,74,199,84,91,No
+P0339,48,Male,Obesity,27.5,115,61,183,63,94,No
+P0340,41,Male,Hypertension,22.2,104,67,164,72,60,No
+P0341,45,Female,Diabetes,23.9,90,70,227,89,89,No
+P0342,51,Male,Heart Disease,31.7,116,79,248,86,74,Yes
+P0343,35,Male,Heart Disease,26.6,136,71,173,59,85,No
+P0344,30,Male,Arthritis,18.8,118,71,169,79,97,No
+P0345,48,Male,Heart Disease,30.6,117,68,207,51,124,No
+P0346,27,Female,Asthma,22.7,107,75,177,76,105,Yes
+P0347,52,Female,Diabetes,35.4,118,71,185,98,108,No
+P0348,14,Male,Heart Disease,31.4,110,55,216,64,73,No
+P0349,63,Male,Diabetes,23.8,110,81,123,65,78,No
+P0350,53,Female,Hypertension,32.4,130,74,236,84,145,No
+P0351,49,Female,Obesity,26.3,124,64,193,56,82,No
+P0352,62,Female,Arthritis,30.3,129,65,176,67,141,No
+P0353,74,Female,Obesity,28.4,130,73,187,82,94,Yes
+P0354,63,Male,Asthma,21.8,122,73,189,67,100,No
+P0355,11,Male,Heart Disease,22.8,111,63,129,72,127,No
+P0356,21,Female,None,31.1,113,66,242,84,132,Yes
+P0357,33,Male,Obesity,24.3,108,79,191,80,97,No
+P0358,45,Female,Asthma,24.0,110,75,206,78,90,No
+P0359,54,Female,Hypertension,21.2,120,70,223,71,99,No
+P0360,31,Female,Heart Disease,28.1,126,72,154,79,108,No
+P0361,48,Male,Heart Disease,36.3,104,59,207,74,122,No
+P0362,31,Female,Heart Disease,20.7,96,68,181,80,100,Yes
+P0363,33,Male,Obesity,26.1,113,79,220,69,115,Yes
+P0364,19,Female,Obesity,33.1,107,61,120,73,141,No
+P0365,28,Female,Obesity,25.6,112,57,187,63,110,No
+P0366,20,Male,None,28.3,109,58,169,75,108,No
+P0367,27,Female,None,20.7,107,55,205,65,62,No
+P0368,63,Female,Arthritis,28.1,137,63,206,62,60,Yes
+P0369,27,Male,Thyroid Disorder,25.1,93,61,165,78,110,No
+P0370,92,Male,Hypertension,30.9,124,63,165,78,98,No
+P0371,53,Male,Diabetes,31.9,118,68,186,84,87,No
+P0372,48,Male,Hypertension,38.9,100,74,159,70,106,No
+P0373,29,Male,Arthritis,28.9,108,57,219,80,98,No
+P0374,57,Female,None,27.6,137,81,177,82,128,No
+P0375,34,Male,Diabetes,27.0,112,69,120,80,102,Yes
+P0376,47,Male,Thyroid Disorder,24.2,119,75,177,65,81,No
+P0377,91,Female,Hypertension,27.7,119,68,154,77,125,No
+P0378,43,Male,Thyroid Disorder,24.5,109,73,133,79,95,Yes
+P0379,65,Female,Heart Disease,26.8,119,61,147,75,113,No
+P0380,32,Male,Hypertension,32.6,108,72,194,50,88,Yes
+P0381,44,Male,Asthma,21.0,128,68,237,77,84,No
+P0382,76,Female,Diabetes,31.7,132,76,201,102,102,No
+P0383,33,Female,Diabetes,32.6,100,56,169,71,100,No
+P0384,77,Female,Diabetes,25.4,129,64,206,66,112,Yes
+P0385,57,Female,None,15.4,125,73,174,79,93,No
+P0386,34,Female,Obesity,23.0,123,58,166,79,60,No
+P0387,56,Male,Diabetes,32.5,135,72,150,89,89,No
+P0388,62,Male,Obesity,25.9,112,58,129,60,120,No
+P0389,56,Female,Arthritis,21.0,111,75,176,84,93,Yes
+P0390,16,Female,Diabetes,23.5,93,53,196,82,94,No
+P0391,31,Female,Heart Disease,30.2,109,69,187,73,125,No
+P0392,40,Male,Hypertension,28.7,119,71,175,79,82,No
+P0393,43,Male,Diabetes,24.8,125,61,157,87,61,Yes
+P0394,56,Female,Arthritis,24.2,119,73,211,85,96,Yes
+P0395,48,Male,Diabetes,24.0,114,69,144,61,88,Yes
+P0396,20,Female,Obesity,21.4,109,59,217,85,76,No
+P0397,51,Female,Arthritis,34.1,109,60,155,74,96,No
+P0398,55,Male,Hypertension,24.4,140,53,164,76,112,No
+P0399,55,Female,Obesity,32.1,103,71,139,76,100,No
+P0400,64,Female,Diabetes,33.6,124,57,172,73,108,No
+P0401,60,Male,Thyroid Disorder,31.0,141,70,224,89,145,No
+P0402,53,Female,Asthma,23.8,119,66,208,74,91,No
+P0403,43,Female,None,28.0,113,72,224,62,107,Yes
+P0404,15,Female,Obesity,25.9,102,60,208,70,87,No
+P0405,52,Male,Hypertension,21.5,116,65,151,77,79,No
+P0406,48,Female,Arthritis,27.6,131,73,178,90,85,Yes
+P0407,49,Male,Thyroid Disorder,20.1,95,70,163,82,88,No
+P0408,22,Male,Obesity,31.9,123,66,237,65,109,No
+P0409,25,Female,None,23.7,95,68,148,105,159,No
+P0410,63,Male,None,27.0,119,57,221,78,82,No
+P0411,44,Male,Diabetes,27.4,111,73,221,90,90,No
+P0412,57,Female,Diabetes,24.7,126,73,254,73,98,No
+P0413,45,Female,Obesity,28.9,100,59,176,81,110,No
+P0414,45,Female,Heart Disease,23.6,120,65,215,85,107,No
+P0415,61,Female,None,30.4,142,69,270,90,132,No
+P0416,35,Male,None,19.3,99,64,168,88,60,No
+P0417,46,Male,Heart Disease,26.6,118,70,136,85,60,No
+P0418,36,Male,Diabetes,35.7,106,77,124,71,88,No
+P0419,37,Female,None,21.0,117,74,215,68,127,No
+P0420,39,Female,Diabetes,22.6,114,55,124,79,61,Yes
+P0421,48,Female,None,28.6,110,72,177,86,60,Yes
+P0422,36,Female,Heart Disease,26.9,117,76,205,72,114,Yes
+P0423,67,Male,Arthritis,27.8,141,73,196,88,106,No
+P0424,28,Female,Hypertension,28.4,108,73,205,92,73,No
+P0425,41,Male,Obesity,29.2,122,82,198,64,75,Yes
+P0426,37,Female,Asthma,31.5,100,74,235,65,76,No
+P0427,71,Male,Obesity,28.0,115,73,157,73,103,No
+P0428,48,Female,Hypertension,24.8,122,76,166,79,84,No
+P0429,63,Male,None,29.4,137,71,163,69,112,Yes
+P0430,18,Male,None,35.5,110,63,219,91,60,No
+P0431,49,Male,Diabetes,25.3,114,65,222,80,79,No
+P0432,61,Female,Hypertension,21.1,121,82,206,75,72,No
+P0433,46,Female,Hypertension,31.5,104,60,231,58,94,No
+P0434,64,Male,Arthritis,25.4,128,82,149,59,87,No
+P0435,35,Male,Obesity,15.1,121,69,248,78,120,Yes
+P0436,70,Female,Obesity,30.2,120,59,243,49,60,Yes
+P0437,86,Male,Diabetes,23.3,125,76,216,87,101,Yes
+P0438,38,Female,Heart Disease,25.5,116,50,252,73,114,No
+P0439,36,Female,Obesity,27.7,108,70,132,114,146,No
+P0440,71,Male,Asthma,27.0,124,78,172,103,88,No
+P0441,73,Male,Thyroid Disorder,29.5,147,66,164,73,108,Yes
+P0442,35,Female,Hypertension,23.8,110,66,215,74,60,No
+P0443,37,Male,Arthritis,28.6,109,81,153,87,60,No
+P0444,39,Male,Heart Disease,24.7,107,62,217,95,121,No
+P0445,20,Female,Heart Disease,29.7,114,55,238,55,100,No
+P0446,28,Female,Arthritis,29.1,108,76,214,54,129,No
+P0447,26,Female,Arthritis,21.3,103,80,200,68,66,No
+P0448,31,Female,Thyroid Disorder,31.4,124,65,155,82,113,No
+P0449,44,Male,Hypertension,23.3,130,75,160,81,147,Yes
+P0450,49,Male,Hypertension,30.0,111,78,234,88,110,No
+P0451,72,Female,None,27.8,107,65,217,61,107,No
+P0452,27,Female,Obesity,35.2,120,60,189,47,100,No
+P0453,62,Male,Diabetes,24.9,115,79,175,85,61,No
+P0454,41,Female,Hypertension,24.3,122,80,120,65,134,No
+P0455,44,Male,Hypertension,25.9,96,71,153,51,85,No
+P0456,57,Female,None,24.5,129,62,257,77,113,No
+P0457,24,Male,Diabetes,30.0,96,79,145,85,61,No
+P0458,51,Male,Diabetes,17.9,125,63,197,74,71,No
+P0459,47,Male,Diabetes,20.7,117,64,225,70,136,Yes
+P0460,53,Male,Heart Disease,20.7,109,71,146,73,91,No
+P0461,50,Male,Hypertension,30.8,113,80,196,71,136,No
+P0462,89,Female,Obesity,34.6,138,80,223,59,98,No
+P0463,33,Female,Hypertension,25.5,113,68,190,66,60,No
+P0464,35,Female,None,25.2,118,69,290,81,122,No
+P0465,33,Female,Diabetes,26.4,131,65,132,79,85,No
+P0466,35,Male,Obesity,31.8,97,70,227,77,117,No
+P0467,33,Male,None,21.4,128,50,184,63,101,No
+P0468,66,Female,Arthritis,27.2,124,68,217,73,61,No
+P0469,70,Male,Obesity,30.9,116,72,205,49,104,No
+P0470,34,Female,Diabetes,28.5,99,56,164,77,155,No
+P0471,30,Male,Heart Disease,26.9,109,68,198,92,112,No
+P0472,53,Female,Arthritis,31.0,128,66,125,57,99,Yes
+P0473,35,Male,Thyroid Disorder,14.0,111,79,211,68,127,No
+P0474,56,Female,Arthritis,29.4,135,81,200,79,105,No
+P0475,48,Female,Obesity,22.7,102,63,212,90,105,No
+P0476,17,Female,None,16.8,106,61,227,70,73,No
+P0477,72,Male,Asthma,28.6,113,70,203,67,106,No
+P0478,77,Female,Hypertension,32.9,131,68,195,51,126,No
+P0479,33,Female,Obesity,25.3,120,67,159,76,79,No
+P0480,38,Female,Thyroid Disorder,30.8,109,60,165,100,136,No
+P0481,50,Female,Hypertension,34.1,91,58,232,78,98,Yes
+P0482,51,Female,Arthritis,32.6,120,73,240,75,78,No
+P0483,56,Male,Diabetes,34.2,124,73,182,79,125,Yes
+P0484,81,Female,Obesity,29.7,132,66,192,75,93,No
+P0485,41,Female,Hypertension,26.4,127,73,158,65,119,No
+P0486,30,Female,Asthma,18.0,100,59,231,85,93,No
+P0487,20,Male,None,24.8,114,65,213,78,99,No
+P0488,31,Male,Heart Disease,21.8,123,71,258,75,112,Yes
+P0489,44,Female,Arthritis,36.9,98,66,159,63,107,No
+P0490,77,Female,None,25.1,130,75,177,91,60,No
+P0491,35,Male,Thyroid Disorder,26.6,107,61,198,83,72,No
+P0492,49,Female,Diabetes,28.8,116,66,213,68,123,No
+P0493,44,Male,Heart Disease,26.2,119,65,182,87,97,No
+P0494,66,Male,Hypertension,34.5,118,64,159,69,87,Yes
+P0495,90,Male,Thyroid Disorder,22.9,125,72,221,66,66,No
+P0496,35,Male,Thyroid Disorder,27.0,113,53,215,66,73,No
+P0497,36,Female,Obesity,22.3,102,61,158,54,60,No
+P0498,63,Male,None,19.4,111,67,237,81,97,No
+P0499,57,Female,Obesity,22.9,127,67,231,53,85,Yes
+P0500,78,Female,Obesity,25.8,116,70,195,60,76,No
